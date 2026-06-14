@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WIN | Web3 Digital Strategist</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:Inter,sans-serif;
+background:#050505;
+color:#fff;
+overflow-x:hidden;
+}
+body::before{
+content:'';
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 20% 20%,rgba(123,92,255,.15),transparent 30%),
+radial-gradient(circle at 80% 30%,rgba(0,255,200,.12),transparent 30%),
+radial-gradient(circle at 50% 80%,rgba(255,255,255,.06),transparent 40%);
+z-index:-2;
+}
+.grid{
+position:fixed;
+inset:0;
+background-image:
+linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px),
+linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px);
+background-size:40px 40px;
+z-index:-1;
+}
+.container{max-width:1200px;margin:auto;padding:0 24px}
+nav{
+display:flex;justify-content:space-between;align-items:center;
+padding:28px 0;
+}
+.logo{font-weight:900;letter-spacing:3px}
+.glass{
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,.08);
+border-radius:24px;
+}
+.hero{
+min-height:90vh;
+display:flex;
+align-items:center;
+gap:60px;
+flex-wrap:wrap;
+}
+.pfp{
+width:360px;
+border-radius:28px;
+box-shadow:0 0 60px rgba(123,92,255,.25);
+animation:float 5s ease-in-out infinite;
+}
+.hero-content{flex:1;min-width:300px}
+.username{
+color:#8f8f8f;
+margin-bottom:10px;
+}
+h1{
+font-size:clamp(3rem,8vw,6rem);
+line-height:1;
+margin-bottom:12px;
+}
+.gradient{
+background:linear-gradient(90deg,#fff,#7b5cff,#00ffd0);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+.bio{
+font-size:1.1rem;
+color:#cfcfcf;
+line-height:1.8;
+max-width:700px;
+margin:24px 0;
+}
+.btns{
+display:flex;
+gap:16px;
+flex-wrap:wrap;
+}
+.btn{
+padding:14px 24px;
+border-radius:14px;
+text-decoration:none;
+font-weight:700;
+transition:.3s;
+}
+.primary{
+background:linear-gradient(90deg,#7b5cff,#00ffd0);
+color:#000;
+}
+.secondary{
+border:1px solid rgba(255,255,255,.15);
+color:#fff;
+}
+.btn:hover{transform:translateY(-4px)}
+section{padding:80px 0}
+.section-title{
+font-size:2rem;
+margin-bottom:24px;
+}
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:24px;
+}
+.card{
+padding:24px;
+transition:.3s;
+}
+.card:hover{
+transform:translateY(-8px);
+}
+.works{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:24px;
+}
+.work{
+padding:40px;
+text-align:center;
+border:2px dashed rgba(255,255,255,.15);
+min-height:220px;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+.contact{
+padding:40px;
+}
+footer{
+text-align:center;
+padding:40px;
+color:#888;
+}
+@keyframes float{
+50%{transform:translateY(-15px)}
+}
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:all .8s ease;
+}
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+</style>
+</head>
+<body>
+<div class="grid"></div>
+
+<div class="container">
+<nav>
+<div class="logo">WIN</div>
+<div>@delusionalwin</div>
+</nav>
+
+<section class="hero">
+<img class="pfp glass" src="https://placehold.co/600x600?text=Replace+With+Your+PFP" alt="pfp">
+
+<div class="hero-content">
+<div class="username">content writer • community manager • content creator • degen</div>
+
+<h1><span class="gradient">win</span><br>digital strategist</h1>
+
+<p class="bio">
+i help web3 brands turn attention into growth. with over two years of experience navigating the digital trenches, i create high-performing content, manage thriving communities, and execute growth-focused campaigns that deliver measurable results.
+from viral-ready content assets to full-scale marketing execution, my focus is simple: build communities, amplify narratives, and turn vision into impact.
+</p>
+
+<div class="btns">
+<a href="mailto:jp8568023@gmail.com" class="btn primary">hire me</a>
+<a href="#works" class="btn secondary">view work</a>
+</div>
+</div>
+</section>
+
+<section class="fade">
+<h2 class="section-title">what i bring</h2>
+<div class="cards">
+<div class="card glass">
+<h3>content creation</h3>
+<p>threads, videos, visuals, animations, campaigns, and social content designed to capture attention.</p>
+</div>
+<div class="card glass">
+<h3>community management</h3>
+<p>building engaged communities that retain users, spark conversations, and drive loyalty.</p>
+</div>
+<div class="card glass">
+<h3>growth strategy</h3>
+<p>end-to-end campaign planning and execution focused on adoption, engagement, and growth.</p>
+</div>
+</div>
+</section>
+
+<section id="works" class="fade">
+<h2 class="section-title">selected work</h2>
+<div class="works">
+<div class="work glass">drop your best case study here</div>
+<div class="work glass">embed screenshots, videos, tweets, or campaigns</div>
+<div class="work glass">connect dropbox or google drive portfolio</div>
+<div class="work glass">show community growth metrics and results</div>
+</div>
+</section>
+
+<section class="fade">
+<div class="contact glass">
+<h2 class="section-title">reach out</h2>
+<p><strong>email:</strong> jp8568023@gmail.com</p>
+<p><strong>telegram:</strong> @delusionalwin</p>
+<p><strong>x:</strong> dms are open</p>
+<br>
+<p>need content, community growth, or web3 strategy? let's build something worth talking about.</p>
+</div>
+</section>
+
+<footer>
+© win • @delusionalwin
+</footer>
+</div>
+
+<script>
+const observer = new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+});
+document.querySelectorAll('.fade').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
